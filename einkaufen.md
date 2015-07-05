@@ -13,6 +13,9 @@
 
 * Eimer
 * Silikonmasse
+* wasserdichtes Tape
+* Verlegekabel
 * Spule für Vertikutierer
 * Doppelhahn
 * Dichtungsring für Handpumpe
+* Schlauch-Klemmschellen für ⌀=10mm
