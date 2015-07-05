@@ -24,3 +24,6 @@
 * Antibrumm
 * dünger
 * dach reparieren
+* Stange für Pflanzen (wendel und gerade)
+* schalterkrams für licht in Hütte
+* Holzstab 10-12mm
