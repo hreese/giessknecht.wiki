@@ -13,3 +13,6 @@
 
 * Eimer
 * Silikonmasse
+* Spule für Vertikutierer
+* Doppelhahn
+* Dichtungsring für Handpumpe
