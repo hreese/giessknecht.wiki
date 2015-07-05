@@ -16,9 +16,9 @@
 * wasserdichtes Tape
 * Verlegekabel
 * Spule für Vertikutierer
-* Doppelhahn
+* Doppelhahn (1/2")
 * Dichtungsring für Handpumpe
-* Schlauch-Klemmschellen für ⌀=10mm
+* Schlauch-Klemmschellen für ⌀=14mm
 * Fackeln
 * Teelichter
 * Antibrumm
@@ -28,4 +28,4 @@
 * schalterkrams für licht in Hütte
 * Holzstab 10-12mm
 * LED-Licht für Kammer
-* Anschluss Gardena-Schlauf von Spüle zum Balkon
+* Anschluss Gardena-Schlauch von Spüle zum Balkon
