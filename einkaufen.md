@@ -7,6 +7,7 @@
 * 5m [PVC-Schlauch 6/10](http://www.ebay.de/itm/261652440682)
 * 10x [Schlauchverbinder 10mm](http://www.ebay.de/itm/220876287833)
 * 30x [T-Stück-Verbinder 10mm](http://www.ebay.de/itm/320822591658)
+* 6x [Flow](http://eud.dx.com//product/yf-s201-hall-effect-water-flow-counter-sensor-black-844217625) [Sensor](http://eud.dx.com//product/s201c-pc-water-flow-sensor-transparent-dc-5-15v-844335536) (datasheets [1](https://github.com/hreese/giessknecht/blob/master/doc/datasheets/YF-21_Water_flow_sensor_datasheet.pdf), [2](https://github.com/hreese/giessknecht/blob/master/doc/datasheets/YF-S20_Water_flow_sensor_datasheet.pdf))
 
 # todo
 
