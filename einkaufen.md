@@ -27,3 +27,5 @@
 * Stange für Pflanzen (wendel und gerade)
 * schalterkrams für licht in Hütte
 * Holzstab 10-12mm
+* LED-Licht für Kammer
+* Anschluss Gardena-Schlauf von Spüle zum Balkon
