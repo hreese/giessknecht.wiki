@@ -22,3 +22,5 @@
 * Fackeln
 * Teelichter
 * Antibrumm
+* dünger
+* dach reparieren
