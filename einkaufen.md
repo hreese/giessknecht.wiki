@@ -19,3 +19,6 @@
 * Doppelhahn
 * Dichtungsring für Handpumpe
 * Schlauch-Klemmschellen für ⌀=10mm
+* Fackeln
+* Teelichter
+* Antibrumm
