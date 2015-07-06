@@ -1,25 +1,10 @@
 # todo
 
 * Tisch(e)
-* Eimer
-* Silikonmasse
-* wasserdichtes Tape
-* Verlegekabel
-* ~Spule für Vertikutierer~
-* Doppelhahn (1/2")
+* Spule für Vertikutierer
 * Dichtungsring für Handpumpe
-* Schlauch-Klemmschellen (14mm)
-* (Fackeln)
-* (Teelichter)
 * (Antibrumm)
-* Dünger
 * Vordach reparieren
-* Stange für Pflanzen (wendel und gerade)
-* Schalterkrams für Licht in Hütte
-* Holzstab 10-12mm
-* (LED-Licht für Kammer)
-* Anschluss Gardena-Schlauch von Spüle zum Balkon
-* (Malervlies)
 
 # done
 
