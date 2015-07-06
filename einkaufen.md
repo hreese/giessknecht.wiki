@@ -5,21 +5,21 @@
 * Silikonmasse
 * wasserdichtes Tape
 * Verlegekabel
-* Spule für Vertikutierer
+* ~Spule für Vertikutierer~
 * Doppelhahn (1/2")
 * Dichtungsring für Handpumpe
-* Schlauch-Klemmschellen für ⌀=14mm
+* Schlauch-Klemmschellen (14mm)
 * (Fackeln)
 * (Teelichter)
-* Antibrumm
-* dünger
-* dach reparieren
+* (Antibrumm)
+* Dünger
+* Vordach reparieren
 * Stange für Pflanzen (wendel und gerade)
-* schalterkrams für licht in Hütte
+* Schalterkrams für Licht in Hütte
 * Holzstab 10-12mm
-* LED-Licht für Kammer
+* (LED-Licht für Kammer)
 * Anschluss Gardena-Schlauch von Spüle zum Balkon
-* (malervlies)
+* (Malervlies)
 
 # done
 
